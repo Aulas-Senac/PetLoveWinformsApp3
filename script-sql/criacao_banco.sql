@@ -15,3 +15,7 @@ GO
 
 SELECT * FROM pets;
 
+use master;
+GO
+drop database petlove_db;
+GO
