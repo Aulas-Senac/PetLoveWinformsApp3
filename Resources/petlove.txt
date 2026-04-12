@@ -1,0 +1,200 @@
+Bob
+Cachorro
+Labrador Retriever
+3
+Mia
+Gato
+Siamês
+2
+Rex
+Cachorro
+Bulldog Francês
+4
+Luna
+Gato
+Persa
+5
+Toby
+Cachorro
+Golden Retriever
+1
+Bella
+Gato
+Maine Coon
+3
+Max
+Cachorro
+Poodle
+6
+Simba
+Gato
+British Shorthair
+2
+Thor
+Cachorro
+Pastor Alemão
+5
+Nina
+Gato
+Sphynx
+1
+Rocky
+Cachorro
+Beagle
+4
+Chloe
+Gato
+Bengal
+3
+Zeus
+Cachorro
+Husky Siberiano
+2
+Lola
+Gato
+Ragdoll
+5
+Jack
+Cachorro
+Shih Tzu
+7
+Cleo
+Gato
+Angorá
+4
+Buddy
+Cachorro
+Doberman
+6
+Daisy
+Gato
+Sagrado da Birmânia
+2
+Charlie
+Cachorro
+Border Collie
+3
+Molly
+Gato
+Scottish Fold
+1
+Sam
+Cachorro
+Rottweiler
+5
+Sophie
+Gato
+Persa
+6
+Oliver
+Cachorro
+Pinscher
+2
+Lucy
+Gato
+Siamês
+4
+Leo
+Cachorro
+Cocker Spaniel
+3
+Maggie
+Gato
+Maine Coon
+2
+Oscar
+Cachorro
+Pug
+5
+Ruby
+Gato
+Sphynx
+3
+Henry
+Cachorro
+Chow Chow
+4
+Lilly
+Gato
+Ragdoll
+1
+Bobby
+Cachorro
+Labrador Retriever
+6
+Angel
+Gato
+British Shorthair
+4
+Duke
+Cachorro
+Beagle
+2
+Coco
+Gato
+Bengal
+5
+Hunter
+Cachorro
+Golden Retriever
+3
+Sasha
+Gato
+Angorá
+2
+Murphy
+Cachorro
+Shih Tzu
+7
+Princess
+Gato
+Sagrado da Birmânia
+3
+Oscar Jr
+Cachorro
+Bulldog Inglês
+4
+Ginger
+Gato
+Persa
+1
+Scout
+Cachorro
+Pastor Alemão
+5
+Lilly Belle
+Gato
+Siamês
+6
+Ace
+Cachorro
+Border Collie
+2
+Mimi
+Gato
+Maine Coon
+3
+Finn
+Cachorro
+Poodle
+6
+Dottie
+Gato
+Scottish Fold
+2
+Ranger
+Cachorro
+Doberman
+4
+Penny
+Gato
+Ragdoll
+3
+Zephyr
+Cachorro
+Cocker Spaniel
+5
+Tinker
+Gato
+Bengal
+1

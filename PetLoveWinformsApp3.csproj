@@ -33,11 +33,14 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="MaterialSkin, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <HintPath>packages\MaterialSkin.0.2.1\lib\MaterialSkin.dll</HintPath>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="ReaLTaiizor, Version=3.8.1.6, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\ReaLTaiizor.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -49,21 +52,21 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="PetExtensions.cs" />
-    <Compile Include="PetForms.cs">
+    <Compile Include="Data\PetExtensions.cs" />
+    <Compile Include="Forms\PetForms.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="PetForms.Designer.cs">
+    <Compile Include="Forms\PetForms.Designer.cs">
       <DependentUpon>PetForms.cs</DependentUpon>
     </Compile>
-    <Compile Include="petlove_dbDataSet.Designer.cs">
+    <Compile Include="Data\petlove_dbDataSet.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>petlove_dbDataSet.xsd</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="PetForms.resx">
+    <EmbeddedResource Include="Forms\PetForms.resx">
       <DependentUpon>PetForms.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
@@ -74,17 +77,17 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
-    <None Include="packages.config" />
-    <None Include="petlove_dbDataSet.xsc">
+    <None Include="Data\petlove_dbDataSet.xsc">
       <DependentUpon>petlove_dbDataSet.xsd</DependentUpon>
     </None>
-    <None Include="petlove_dbDataSet.xsd">
+    <None Include="Data\petlove_dbDataSet.xsd">
       <Generator>MSDataSetGenerator</Generator>
       <LastGenOutput>petlove_dbDataSet.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
     </None>
-    <None Include="petlove_dbDataSet.xss">
+    <None Include="Data\petlove_dbDataSet.xss">
       <DependentUpon>petlove_dbDataSet.xsd</DependentUpon>
     </None>
     <None Include="Properties\Settings.settings">
@@ -99,6 +102,12 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <None Include="Resources\pawprint.png" />
+    <None Include="Resources\patas.png" />
+    <Content Include="Resources\petlove.txt" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

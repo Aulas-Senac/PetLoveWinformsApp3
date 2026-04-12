@@ -1,30 +1,96 @@
-﻿using MaterialSkin.Controls;
-using PetLoveWinformsApp3.petlove_dbDataSetTableAdapters;
+﻿using PetLoveWinformsApp3.Data.petlove_dbDataSetTableAdapters;
 using System;
 using System.Data;
 using System.Diagnostics.Eventing.Reader;
 using System.IO;
 using System.Linq;
 using System.Windows.Forms;
-using static PetLoveWinformsApp3.petlove_dbDataSet;
+using static PetLoveWinformsApp3.Data.petlove_dbDataSet;
+
 
 namespace PetLoveWinformsApp3
 {
-    public partial class PetForms : MaterialForm
+    public partial class PetForms : Form
     {
+        #region campos
         private OpenFileDialog _openFileDialog = new OpenFileDialog();
         private string _caminho;
         private bool isExtraido;
+        #endregion
 
+        #region construtor
         public PetForms()
         {
             InitializeComponent();
+            CarregarConfiguracoesIniciais();
+        }
+        #endregion
 
+        #region metodos
+        private void CarregarBanco()
+        {
+            petsTableAdapter petsTable = new petsTableAdapter();
+            var dados = petsTable.GetData();
+
+            foreach (var linha in dados)
+            {
+                lboPets.Items.Add(linha);
+            }
+        }
+
+        private void LimparElementos()
+        {
+            txtNome.Clear();
+            txtTipo.Clear();
+            txtRaca.Clear();
+            txtIdade.Clear();
+        }
+
+        private void CarregarConfiguracoesIniciais()
+        {
+            // botões
             btnSalvar.Visible = false;
             btnLimpar.Visible = false;
             btnExcluir.Visible = false;
-            btnVisualizarBanco.Visible = false;
+
+            // labels
+            lblNome.Visible = false;
+            lblTipo.Visible = false;
+            lblRaca.Visible = false;
+            lblIdade.Visible = false;
+
+            // textos
+            txtNome.Visible = false;
+            txtTipo.Visible = false;
+            txtRaca.Visible = false;
+            txtIdade.Visible = false;
         }
+
+        private Boolean ValidarCampos(out int idade)
+        {
+            idade = 0;
+
+            if (string.IsNullOrWhiteSpace(txtNome.Text) ||
+            string.IsNullOrWhiteSpace(txtTipo.Text) ||
+            string.IsNullOrWhiteSpace(txtRaca.Text) ||
+            string.IsNullOrWhiteSpace(txtIdade.Text))
+            {
+                MessageBox.Show("Preencha todos os campos antes de salvar.", "Atenção", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
+
+            if (!int.TryParse(txtIdade.Text, out idade))
+            {
+                MessageBox.Show("Idade inválida.", "Erro", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return false;
+            }
+
+            return true;
+        }
+
+        #endregion
+
+        #region botoes
 
         private void btnExtrair_Click(object sender, EventArgs e)
         {
@@ -47,10 +113,22 @@ namespace PetLoveWinformsApp3
 
             if (!string.IsNullOrEmpty(_caminho))
             {
+                // botões
                 btnSalvar.Visible = true;
                 btnLimpar.Visible = true;
                 btnExcluir.Visible = true;
-                btnVisualizarBanco.Visible = true;
+
+                // labels
+                lblNome.Visible = true;
+                lblTipo.Visible = true;
+                lblRaca.Visible = true;
+                lblIdade.Visible = true;
+
+                // textos
+                txtNome.Visible = true;
+                txtTipo.Visible = true;
+                txtRaca.Visible = true;
+                txtIdade.Visible = true;
             }
 
             try
@@ -87,62 +165,6 @@ namespace PetLoveWinformsApp3
             {
                 MessageBox.Show($"Ocorreu um erro ao extrair os dados: {ex.Message}", "Erro", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-        }
-
-        private void CarregarBanco()
-        {
-            petsTableAdapter petsTable = new petsTableAdapter();
-            var dados = petsTable.GetData();
-
-            foreach (var linha in dados)
-            {
-                lboPets.Items.Add(linha);
-            }
-        }
-
-        private void lboPets_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            if (lboPets.SelectedItem == null)
-            {
-                return;
-            }
-
-            petsRow pet = lboPets.SelectedItem as petsRow;
-
-            txtNome.Text = pet.nome;
-            txtTipo.Text = pet.tipo;
-            txtRaca.Text = pet.raca;
-            txtIdade.Text = pet.idade.ToString();
-        }
-
-        private void LimparElementos()
-        {
-            txtNome.Clear();
-            txtTipo.Clear();
-            txtRaca.Clear();
-            txtIdade.Clear();
-        }
-
-        private Boolean ValidarCampos(out int idade)
-        {
-            idade = 0;
-
-            if (string.IsNullOrWhiteSpace(txtNome.Text) ||
-            string.IsNullOrWhiteSpace(txtTipo.Text) ||
-            string.IsNullOrWhiteSpace(txtRaca.Text) ||
-            string.IsNullOrWhiteSpace(txtIdade.Text))
-            {
-                MessageBox.Show("Preencha todos os campos antes de salvar.", "Atenção", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return false;
-            }
-
-            if (!int.TryParse(txtIdade.Text, out idade))
-            {
-                MessageBox.Show("Idade inválida.", "Erro", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                return false;
-            }
-
-            return true;
         }
 
         private void btnLimpar_Click(object sender, EventArgs e)
@@ -207,10 +229,23 @@ namespace PetLoveWinformsApp3
             LimparElementos();
         }
 
-        private void btnVisualizarBanco_Click(object sender, EventArgs e)
+        #endregion
+
+        #region eventos
+        private void lboPets_SelectedIndexChanged(object sender, EventArgs e)
         {
-            lboPets.Items.Clear();
-            CarregarBanco();
+            if (lboPets.SelectedItem == null)
+            {
+                return;
+            }
+
+            petsRow pet = lboPets.SelectedItem as petsRow;
+
+            txtNome.Text = pet.nome;
+            txtTipo.Text = pet.tipo;
+            txtRaca.Text = pet.raca;
+            txtIdade.Text = pet.idade.ToString();
         }
+        #endregion
     }
 }

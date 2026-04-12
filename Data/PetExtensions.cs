@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace PetLoveWinformsApp3
+namespace PetLoveWinformsApp3.Data
 {
     // 1. A classe do DataSet deve ser partial e estar no nível do namespace
     public partial class petlove_dbDataSet

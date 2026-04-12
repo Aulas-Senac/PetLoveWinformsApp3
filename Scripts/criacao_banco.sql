@@ -15,7 +15,11 @@ GO
 
 SELECT * FROM pets;
 
-use master;
+use master
 GO
-drop database petlove_db;
+
+drop database petlove_db
+GO
+
+drop table pets
 GO

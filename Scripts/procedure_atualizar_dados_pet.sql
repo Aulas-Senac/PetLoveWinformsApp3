@@ -20,4 +20,4 @@ BEGIN
 END
 GO
 
-EXEC AtualizarDadosPet 1, 'Coringa', 'Palmito', 'Batman Lovers', 3
+EXEC AtualizarDadosPet 1, 'Coringao', 'Palmito', 'Batman Lovers', 3
