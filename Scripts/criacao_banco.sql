@@ -14,12 +14,3 @@ CREATE TABLE pets (
 GO
 
 SELECT * FROM pets;
-
-use master
-GO
-
-drop database petlove_db
-GO
-
-drop table pets
-GO
