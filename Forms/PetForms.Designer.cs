@@ -84,9 +84,9 @@
             // 
             // btnSalvar
             // 
-            this.btnSalvar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(55)))), ((int)(((byte)(17)))));
+            this.btnSalvar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(168)))), ((int)(((byte)(50)))));
             this.btnSalvar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnSalvar.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.btnSalvar.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSalvar.ForeColor = System.Drawing.Color.Transparent;
             this.btnSalvar.Location = new System.Drawing.Point(126, 352);
             this.btnSalvar.Name = "btnSalvar";
@@ -98,9 +98,9 @@
             // 
             // btnLimpar
             // 
-            this.btnLimpar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(158)))), ((int)(((byte)(112)))), ((int)(((byte)(68)))));
+            this.btnLimpar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(168)))), ((int)(((byte)(50)))));
             this.btnLimpar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnLimpar.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLimpar.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLimpar.ForeColor = System.Drawing.Color.Transparent;
             this.btnLimpar.Location = new System.Drawing.Point(38, 352);
             this.btnLimpar.Name = "btnLimpar";
@@ -112,9 +112,9 @@
             // 
             // btnExcluir
             // 
-            this.btnExcluir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(55)))), ((int)(((byte)(17)))));
+            this.btnExcluir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(168)))), ((int)(((byte)(50)))));
             this.btnExcluir.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnExcluir.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.btnExcluir.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnExcluir.ForeColor = System.Drawing.Color.Transparent;
             this.btnExcluir.Location = new System.Drawing.Point(676, 352);
             this.btnExcluir.Name = "btnExcluir";
@@ -137,9 +137,9 @@
             // 
             // btnExtrair
             // 
-            this.btnExtrair.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(55)))), ((int)(((byte)(17)))));
+            this.btnExtrair.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(168)))), ((int)(((byte)(50)))));
             this.btnExtrair.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnExtrair.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.btnExtrair.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnExtrair.ForeColor = System.Drawing.Color.Transparent;
             this.btnExtrair.Location = new System.Drawing.Point(556, 353);
             this.btnExtrair.Name = "btnExtrair";
@@ -151,7 +151,7 @@
             // 
             // pnlHeader
             // 
-            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(55)))), ((int)(((byte)(17)))));
+            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(168)))), ((int)(((byte)(50)))));
             this.pnlHeader.Controls.Add(this.tableLayoutPanel1);
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlHeader.Location = new System.Drawing.Point(0, 0);
@@ -202,6 +202,7 @@
             // 
             // pnlConteudo
             // 
+            this.pnlConteudo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(201)))));
             this.pnlConteudo.Controls.Add(this.panel3);
             this.pnlConteudo.Controls.Add(this.lblIdade);
             this.pnlConteudo.Controls.Add(this.panel2);
