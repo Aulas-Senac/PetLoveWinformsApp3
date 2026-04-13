@@ -37,27 +37,27 @@
             this.btnExtrair = new System.Windows.Forms.Button();
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
-            this.pcoLogo = new System.Windows.Forms.PictureBox();
             this.lblTItulo = new System.Windows.Forms.Label();
+            this.pcoLogo = new System.Windows.Forms.PictureBox();
             this.pnlConteudo = new System.Windows.Forms.Panel();
-            this.pnlNome = new System.Windows.Forms.Panel();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.txtTipo = new System.Windows.Forms.TextBox();
-            this.lblTipo = new System.Windows.Forms.Label();
-            this.panel2 = new System.Windows.Forms.Panel();
-            this.txtRaca = new System.Windows.Forms.TextBox();
-            this.lblRaca = new System.Windows.Forms.Label();
             this.panel3 = new System.Windows.Forms.Panel();
             this.txtIdade = new System.Windows.Forms.TextBox();
             this.lblIdade = new System.Windows.Forms.Label();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.txtRaca = new System.Windows.Forms.TextBox();
+            this.lblRaca = new System.Windows.Forms.Label();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.txtTipo = new System.Windows.Forms.TextBox();
+            this.lblTipo = new System.Windows.Forms.Label();
+            this.pnlNome = new System.Windows.Forms.Panel();
             this.pnlHeader.SuspendLayout();
             this.tableLayoutPanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pcoLogo)).BeginInit();
             this.pnlConteudo.SuspendLayout();
-            this.pnlNome.SuspendLayout();
-            this.panel1.SuspendLayout();
-            this.panel2.SuspendLayout();
             this.panel3.SuspendLayout();
+            this.panel2.SuspendLayout();
+            this.panel1.SuspendLayout();
+            this.pnlNome.SuspendLayout();
             this.SuspendLayout();
             // 
             // lblNome
@@ -112,7 +112,7 @@
             // 
             // btnExcluir
             // 
-            this.btnExcluir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(164)))), ((int)(((byte)(22)))), ((int)(((byte)(26)))));
+            this.btnExcluir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(55)))), ((int)(((byte)(17)))));
             this.btnExcluir.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnExcluir.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.btnExcluir.ForeColor = System.Drawing.Color.Transparent;
@@ -174,18 +174,6 @@
             this.tableLayoutPanel1.Size = new System.Drawing.Size(200, 50);
             this.tableLayoutPanel1.TabIndex = 1;
             // 
-            // pcoLogo
-            // 
-            this.pcoLogo.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pcoLogo.Image = global::PetLoveWinformsApp3.Properties.Resources.patas;
-            this.pcoLogo.Location = new System.Drawing.Point(36, 12);
-            this.pcoLogo.Margin = new System.Windows.Forms.Padding(36, 12, 0, 12);
-            this.pcoLogo.Name = "pcoLogo";
-            this.pcoLogo.Size = new System.Drawing.Size(24, 26);
-            this.pcoLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pcoLogo.TabIndex = 2;
-            this.pcoLogo.TabStop = false;
-            // 
             // lblTItulo
             // 
             this.lblTItulo.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -199,6 +187,18 @@
             this.lblTItulo.TabIndex = 3;
             this.lblTItulo.Text = "Pet Love";
             this.lblTItulo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // pcoLogo
+            // 
+            this.pcoLogo.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pcoLogo.Image = global::PetLoveWinformsApp3.Properties.Resources.patas;
+            this.pcoLogo.Location = new System.Drawing.Point(36, 12);
+            this.pcoLogo.Margin = new System.Windows.Forms.Padding(36, 12, 0, 12);
+            this.pcoLogo.Name = "pcoLogo";
+            this.pcoLogo.Size = new System.Drawing.Size(24, 26);
+            this.pcoLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pcoLogo.TabIndex = 2;
+            this.pcoLogo.TabStop = false;
             // 
             // pnlConteudo
             // 
@@ -220,80 +220,6 @@
             this.pnlConteudo.Name = "pnlConteudo";
             this.pnlConteudo.Size = new System.Drawing.Size(800, 410);
             this.pnlConteudo.TabIndex = 17;
-            // 
-            // pnlNome
-            // 
-            this.pnlNome.Controls.Add(this.txtNome);
-            this.pnlNome.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.pnlNome.Location = new System.Drawing.Point(39, 93);
-            this.pnlNome.Name = "pnlNome";
-            this.pnlNome.Padding = new System.Windows.Forms.Padding(0, 5, 5, 5);
-            this.pnlNome.Size = new System.Drawing.Size(250, 39);
-            this.pnlNome.TabIndex = 1;
-            // 
-            // panel1
-            // 
-            this.panel1.Controls.Add(this.txtTipo);
-            this.panel1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.panel1.Location = new System.Drawing.Point(39, 161);
-            this.panel1.Name = "panel1";
-            this.panel1.Padding = new System.Windows.Forms.Padding(0, 5, 5, 5);
-            this.panel1.Size = new System.Drawing.Size(250, 39);
-            this.panel1.TabIndex = 17;
-            // 
-            // txtTipo
-            // 
-            this.txtTipo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtTipo.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtTipo.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtTipo.Location = new System.Drawing.Point(0, 5);
-            this.txtTipo.Multiline = true;
-            this.txtTipo.Name = "txtTipo";
-            this.txtTipo.Size = new System.Drawing.Size(245, 29);
-            this.txtTipo.TabIndex = 1;
-            // 
-            // lblTipo
-            // 
-            this.lblTipo.AutoSize = true;
-            this.lblTipo.BackColor = System.Drawing.Color.Transparent;
-            this.lblTipo.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.lblTipo.Location = new System.Drawing.Point(34, 139);
-            this.lblTipo.Name = "lblTipo";
-            this.lblTipo.Size = new System.Drawing.Size(38, 19);
-            this.lblTipo.TabIndex = 16;
-            this.lblTipo.Text = "Tipo:";
-            // 
-            // panel2
-            // 
-            this.panel2.Controls.Add(this.txtRaca);
-            this.panel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.panel2.Location = new System.Drawing.Point(39, 228);
-            this.panel2.Name = "panel2";
-            this.panel2.Padding = new System.Windows.Forms.Padding(0, 5, 5, 5);
-            this.panel2.Size = new System.Drawing.Size(250, 39);
-            this.panel2.TabIndex = 3;
-            // 
-            // txtRaca
-            // 
-            this.txtRaca.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtRaca.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtRaca.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtRaca.Location = new System.Drawing.Point(0, 5);
-            this.txtRaca.Multiline = true;
-            this.txtRaca.Name = "txtRaca";
-            this.txtRaca.Size = new System.Drawing.Size(245, 29);
-            this.txtRaca.TabIndex = 1;
-            // 
-            // lblRaca
-            // 
-            this.lblRaca.AutoSize = true;
-            this.lblRaca.BackColor = System.Drawing.Color.Transparent;
-            this.lblRaca.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.lblRaca.Location = new System.Drawing.Point(34, 206);
-            this.lblRaca.Name = "lblRaca";
-            this.lblRaca.Size = new System.Drawing.Size(40, 19);
-            this.lblRaca.TabIndex = 2;
-            this.lblRaca.Text = "Raça:";
             // 
             // panel3
             // 
@@ -327,6 +253,80 @@
             this.lblIdade.TabIndex = 2;
             this.lblIdade.Text = "Idade:";
             // 
+            // panel2
+            // 
+            this.panel2.Controls.Add(this.txtRaca);
+            this.panel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.panel2.Location = new System.Drawing.Point(39, 228);
+            this.panel2.Name = "panel2";
+            this.panel2.Padding = new System.Windows.Forms.Padding(0, 5, 5, 5);
+            this.panel2.Size = new System.Drawing.Size(250, 39);
+            this.panel2.TabIndex = 3;
+            // 
+            // txtRaca
+            // 
+            this.txtRaca.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtRaca.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtRaca.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtRaca.Location = new System.Drawing.Point(0, 5);
+            this.txtRaca.Multiline = true;
+            this.txtRaca.Name = "txtRaca";
+            this.txtRaca.Size = new System.Drawing.Size(245, 29);
+            this.txtRaca.TabIndex = 1;
+            // 
+            // lblRaca
+            // 
+            this.lblRaca.AutoSize = true;
+            this.lblRaca.BackColor = System.Drawing.Color.Transparent;
+            this.lblRaca.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.lblRaca.Location = new System.Drawing.Point(34, 206);
+            this.lblRaca.Name = "lblRaca";
+            this.lblRaca.Size = new System.Drawing.Size(40, 19);
+            this.lblRaca.TabIndex = 2;
+            this.lblRaca.Text = "Raça:";
+            // 
+            // panel1
+            // 
+            this.panel1.Controls.Add(this.txtTipo);
+            this.panel1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.panel1.Location = new System.Drawing.Point(39, 161);
+            this.panel1.Name = "panel1";
+            this.panel1.Padding = new System.Windows.Forms.Padding(0, 5, 5, 5);
+            this.panel1.Size = new System.Drawing.Size(250, 39);
+            this.panel1.TabIndex = 17;
+            // 
+            // txtTipo
+            // 
+            this.txtTipo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtTipo.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtTipo.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtTipo.Location = new System.Drawing.Point(0, 5);
+            this.txtTipo.Multiline = true;
+            this.txtTipo.Name = "txtTipo";
+            this.txtTipo.Size = new System.Drawing.Size(245, 29);
+            this.txtTipo.TabIndex = 1;
+            // 
+            // lblTipo
+            // 
+            this.lblTipo.AutoSize = true;
+            this.lblTipo.BackColor = System.Drawing.Color.Transparent;
+            this.lblTipo.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.lblTipo.Location = new System.Drawing.Point(34, 139);
+            this.lblTipo.Name = "lblTipo";
+            this.lblTipo.Size = new System.Drawing.Size(38, 19);
+            this.lblTipo.TabIndex = 16;
+            this.lblTipo.Text = "Tipo:";
+            // 
+            // pnlNome
+            // 
+            this.pnlNome.Controls.Add(this.txtNome);
+            this.pnlNome.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.pnlNome.Location = new System.Drawing.Point(39, 93);
+            this.pnlNome.Name = "pnlNome";
+            this.pnlNome.Padding = new System.Windows.Forms.Padding(0, 5, 5, 5);
+            this.pnlNome.Size = new System.Drawing.Size(250, 39);
+            this.pnlNome.TabIndex = 1;
+            // 
             // PetForms
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -342,14 +342,14 @@
             ((System.ComponentModel.ISupportInitialize)(this.pcoLogo)).EndInit();
             this.pnlConteudo.ResumeLayout(false);
             this.pnlConteudo.PerformLayout();
-            this.pnlNome.ResumeLayout(false);
-            this.pnlNome.PerformLayout();
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
-            this.panel2.ResumeLayout(false);
-            this.panel2.PerformLayout();
             this.panel3.ResumeLayout(false);
             this.panel3.PerformLayout();
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
+            this.pnlNome.ResumeLayout(false);
+            this.pnlNome.PerformLayout();
             this.ResumeLayout(false);
 
         }
